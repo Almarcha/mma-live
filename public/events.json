@@ -1,11 +1,5 @@
 [
   {
-    "name": "Gane vs Hokit",
-    "date": "2026-11-14",
-    "location": "Madison Square Garden",
-    "url": "https://www.ufc.com/event/ufc-334"
-  },
-  {
     "name": "Prochazka vs Stirling",
     "date": "2026-11-21",
     "location": "ABHA Arena",
@@ -24,10 +18,16 @@
     "url": "https://www.ufc.com/event/ufc-335"
   },
   {
-    "name": "TBD vs TBD",
+    "name": "Rodriguez vs Garcia",
     "date": "2027-01-16",
     "location": "American Airlines Center",
     "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027"
+  },
+  {
+    "name": "Bonfim vs Brady",
+    "date": "2027-01-23",
+    "location": "Meta APEX",
+    "url": "https://www.ufc.com/event/ufc-fight-night-january-23-2027"
   },
   {
     "name": "Van vs Kape",
@@ -42,10 +42,10 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-february-06-2027"
   },
   {
-    "name": "Van vs Pantoja 2",
-    "date": "2027-09-19",
-    "location": "Crypto.com Arena",
-    "url": "https://www.ufc.com/event/cryptocom-ufc-331"
+    "name": "Pyfer vs Nickal",
+    "date": "2027-02-13",
+    "location": "Rocket Arena",
+    "url": "https://www.ufc.com/event/ufc-fight-night-february-13-2027"
   },
   {
     "name": "Rosas Jr. vs Barcelos",
@@ -88,5 +88,11 @@
     "date": "2027-11-07",
     "location": "Meta APEX",
     "url": "https://www.ufc.com/event/ufc-fight-night-november-07-2026"
+  },
+  {
+    "name": "Gane vs Hokit",
+    "date": "2027-11-14",
+    "location": "Madison Square Garden",
+    "url": "https://www.ufc.com/event/ufc-334"
   }
 ]
