@@ -1,11 +1,5 @@
 [
   {
-    "name": "Prochazka vs Stirling",
-    "date": "2026-11-21",
-    "location": "ABHA Arena",
-    "url": "https://www.ufc.com/event/ufc-fight-night-november-21-2026"
-  },
-  {
     "name": "Adesanya vs Magomedov",
     "date": "2026-12-05",
     "location": "The Venue",
@@ -94,5 +88,11 @@
     "date": "2027-11-14",
     "location": "Madison Square Garden",
     "url": "https://www.ufc.com/event/ufc-334"
+  },
+  {
+    "name": "Prochazka vs Stirling",
+    "date": "2027-11-21",
+    "location": "ABHA Arena",
+    "url": "https://www.ufc.com/event/ufc-fight-night-november-21-2026"
   }
 ]
