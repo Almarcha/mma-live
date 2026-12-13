@@ -1,11 +1,5 @@
 [
   {
-    "name": "Oliveira vs Lopes",
-    "date": "2026-12-12",
-    "location": "T-Mobile Arena",
-    "url": "https://www.ufc.com/event/ufc-335"
-  },
-  {
     "name": "Rodriguez vs Garcia",
     "date": "2027-01-16",
     "location": "American Airlines Center",
@@ -36,7 +30,7 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-february-13-2027"
   },
   {
-    "name": "TBD vs TBD",
+    "name": "Strickland vs Imavov",
     "date": "2027-02-20",
     "location": "Kia Center",
     "url": "https://www.ufc.com/event/ufc-337"
@@ -48,10 +42,10 @@
     "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
   },
   {
-    "name": "Allen vs Duncan",
-    "date": "2027-10-10",
+    "name": "TBD vs TBD",
+    "date": "2027-03-06",
     "location": "Meta APEX",
-    "url": "https://www.ufc.com/event/ufc-fight-night-october-10-2026"
+    "url": "https://www.ufc.com/event/ufc-fight-night-march-06-2027"
   },
   {
     "name": "Buckley vs Malott",
@@ -94,5 +88,11 @@
     "date": "2027-12-05",
     "location": "The Venue",
     "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+  },
+  {
+    "name": "Oliveira vs Lopes",
+    "date": "2027-12-12",
+    "location": "T-Mobile Arena",
+    "url": "https://www.ufc.com/event/ufc-335"
   }
 ]
